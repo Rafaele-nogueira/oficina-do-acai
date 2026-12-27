@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oficina do Açaí | Isso não é só açaí. É desejo.</title>
+  <meta name="description" content="Oficina do Açaí em Itapuã, Salvador — açaí bem cremoso, com os complementos em potinhos separados pra chegar tudo crocante.">
+  <meta name="theme-color" content="#14011a">
+  <link rel="icon" href="img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+  <!-- ============ SPRITE DE INGREDIENTES (SVG reutilizável) ============ -->
+  <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="g-straw" cx="40%" cy="35%" r="70%">
+        <stop offset="0" stop-color="#ff5a6e"/><stop offset=".6" stop-color="#e0182f"/><stop offset="1" stop-color="#8e0718"/>
+      </radialGradient>
+      <radialGradient id="g-banana" cx="45%" cy="40%" r="65%">
+        <stop offset="0" stop-color="#fffbe6"/><stop offset=".7" stop-color="#fbeeb4"/><stop offset="1" stop-color="#e9cf72"/>
+      </radialGradient>
+      <radialGradient id="g-berry" cx="35%" cy="30%" r="75%">
+        <stop offset="0" stop-color="#8a2fa8"/><stop offset=".55" stop-color="#3d0750"/><stop offset="1" stop-color="#14011a"/>
+      </radialGradient>
+      <linearGradient id="g-leaf" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#a6ff3a"/><stop offset="1" stop-color="#3f9a00"/>
+      </linearGradient>
+      <linearGradient id="g-choco" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#7a4422"/><stop offset="1" stop-color="#3a1c0c"/>
+      </linearGradient>
+      <radialGradient id="g-dome" cx="40%" cy="25%" r="80%">
+        <stop offset="0" stop-color="#9a2cba"/><stop offset=".45" stop-color="#5c0a73"/><stop offset="1" stop-color="#2a0335"/>
+      </radialGradient>
+      <linearGradient id="g-drip" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#5c0a73"/><stop offset="1" stop-color="#2a0335"/>
+      </linearGradient>
+      <linearGradient id="g-cup" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#2a0335"/><stop offset=".35" stop-color="#5a0b70"/><stop offset=".6" stop-color="#4a085e"/><stop offset="1" stop-color="#1c0224"/>
+      </linearGradient>
+      <linearGradient id="g-glass" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="g-bowl" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#f6dcb4"/><stop offset="1" stop-color="#c99a62"/>
+      </linearGradient>
+    </defs>
+
+    <symbol id="i-strawberry" viewBox="0 0 100 112">
+      <path d="M50 108C20 98 4 64 9 42 14 23 34 20 50 29 66 20 86 23 91 42 96 64 80 98 50 108Z" fill="url(#g-straw)"/>
+      <g fill="#ffd86b" opacity=".85">
+        <ellipse cx="32" cy="48" rx="2" ry="3.2"/><ellipse cx="50" cy="44" rx="2" ry="3.2"/><ellipse cx="68" cy="48" rx="2" ry="3.2"/>
+        <ellipse cx="24" cy="64" rx="2" ry="3.2"/><ellipse cx="42" cy="62" rx="2" ry="3.2"/><ellipse cx="60" cy="62" rx="2" ry="3.2"/><ellipse cx="77" cy="64" rx="2" ry="3.2"/>
+        <ellipse cx="34" cy="80" rx="2" ry="3.2"/><ellipse cx="52" cy="80" rx="2" ry="3.2"/><ellipse cx="68" cy="80" rx="2" ry="3.2"/><ellipse cx="50" cy="96" rx="2" ry="3.2"/>
+      </g>
+      <path d="M24 32 34 8 46 26 52 4 60 26 74 10 78 34C64 25 40 25 24 32Z" fill="url(#g-leaf)"/>
+      <ellipse cx="30" cy="50" rx="7" ry="14" fill="#fff" opacity=".28" transform="rotate(20 30 50)"/>
+    </symbol>
+
+    <symbol id="i-banana" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="#e9cf72"/>
+      <circle cx="50" cy="50" r="40" fill="url(#g-banana)"/>
+      <g fill="#b89a4a" opacity=".55">
+        <ellipse cx="50" cy="38" rx="2.4" ry="5"/><ellipse cx="50" cy="62" rx="2.4" ry="5"/>
+        <ellipse cx="39" cy="50" rx="5" ry="2.4"/><ellipse cx="61" cy="50" rx="5" ry="2.4"/>
+      </g>
+      <circle cx="50" cy="50" r="4" fill="#d4b866"/>
+      <ellipse cx="36" cy="30" rx="10" ry="5" fill="#fff" opacity=".5" transform="rotate(-30 36 30)"/>
+    </symbol>
+
+    <symbol id="i-berry" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="18" fill="url(#g-berry)"/>
+      <ellipse cx="13" cy="12" rx="5" ry="3" fill="#fff" opacity=".45" transform="rotate(-30 13 12)"/>
+      <circle cx="20" cy="3.5" r="2" fill="#2a0335"/>
+    </symbol>
+
+    <symbol id="i-leaf" viewBox="0 0 120 60">
+      <path d="M4 30C30 2 80 -2 116 30 80 62 30 58 4 30Z" fill="url(#g-leaf)"/>
+      <path d="M6 30H112" stroke="#2f7a00" stroke-width="2.5" fill="none"/>
+      <g stroke="#2f7a00" stroke-width="1.4" fill="none" opacity=".7">
+        <path d="M30 30 42 16M50 30 62 12M70 30 82 14M30 30 42 44M50 30 62 48M70 30 82 46"/>
+      </g>
+    </symbol>
+
+    <symbol id="i-choco" viewBox="0 0 80 80">
+      <rect x="6" y="6" width="68" height="68" rx="8" fill="url(#g-choco)"/>
+      <g fill="#fff" opacity=".1"><rect x="12" y="12" width="26" height="26" rx="4"/><rect x="42" y="12" width="26" height="26" rx="4"/><rect x="12" y="42" width="26" height="26" rx="4"/><rect x="42" y="42" width="26" height="26" rx="4"/></g>
+      <path d="M10 14Q10 10 16 10H40" stroke="#fff" stroke-width="3" opacity=".35" fill="none" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-coconut" viewBox="0 0 100 70">
+      <path d="M6 40C10 12 90 12 94 40 80 66 20 66 6 40Z" fill="#5a3518"/>
+      <path d="M14 40C20 22 80 22 86 40 74 56 26 56 14 40Z" fill="#fffaf0"/>
+      <ellipse cx="38" cy="34" rx="12" ry="4" fill="#fff" opacity=".9"/>
+    </symbol>
+
+    <symbol id="i-bowl" viewBox="0 0 300 200">
+      <path d="M40 80C30 30 110 10 150 12 190 10 270 30 260 80Z" fill="url(#g-dome)"/>
+      <ellipse cx="110" cy="42" rx="34" ry="9" fill="#fff" opacity=".22" transform="rotate(-12 110 42)"/>
+      <path d="M14 78H286C282 150 230 192 150 192 70 192 18 150 14 78Z" fill="url(#g-bowl)"/>
+      <path d="M14 78H286" stroke="#fff3df" stroke-width="8" stroke-linecap="round"/>
+      <g stroke="#b5864e" stroke-width="2" opacity=".5" fill="none">
+        <path d="M60 96C64 140 90 170 110 180M110 92C112 140 125 170 135 186M190 92C188 140 175 170 165 186M240 96C236 140 210 170 190 180"/>
+      </g>
+      <ellipse cx="80" cy="110" rx="16" ry="40" fill="#fff" opacity=".18" transform="rotate(-20 80 110)"/>
+    </symbol>
+
+    <symbol id="frond" viewBox="0 0 400 400"></symbol>
+  </svg>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="loader" aria-hidden="true">
+    <img src="img/logo.jpg" alt="" class="loader__logo">
+    <div class="loader__bar"><span></span></div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <a href="#inicio" class="brand" aria-label="Oficina do Açaí — início">
+      <img src="img/logo.jpg" alt="Oficina do Açaí">
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#sabores">Combos</a>
+      <a href="#monte">Monte o seu</a>
+      <a href="#oficina">A Oficina</a>
+      <a href="#" data-ifood target="_blank" rel="noopener" class="pill">Pedir no iFood</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__fronds">
+          <svg class="frond frond--1"><use href="#frond"/></svg>
+          <svg class="frond frond--2"><use href="#frond"/></svg>
+          <svg class="frond frond--3"><use href="#frond"/></svg>
+        </div>
+        <canvas class="hero__particles"></canvas>
+        <div class="hero__glow"></div>
+        <div class="hero__bigword">AÇAÍ</div>
+      </div>
+
+      <div class="hero__stage">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="dot"></span> Oficina do Açaí · Itapuã, Salvador</p>
+          <h1 class="headline" aria-label="Isso não é só açaí. É desejo.">
+            <span class="line"><span class="word">ISSO</span> <span class="word">NÃO</span> <span class="word">É</span></span>
+            <span class="line"><span class="word">SÓ</span> <span class="word">AÇAÍ.</span></span>
+            <span class="line line--accent"><span class="word">É</span> <span class="word">DESEJO.</span></span>
+          </h1>
+          <p class="hero__sub">Bem cremoso, gelado e intenso. Os complementos vão em potinhos separados, pra chegar tudo crocante.</p>
+          <div class="hero__ctas">
+            <a href="#monte" class="btn btn--lime"><span>Montar meu açaí</span></a>
+            <a href="#" data-ifood target="_blank" rel="noopener" class="btn btn--ghost btn--ifood"><span>Pedir no iFood</span></a>
+          </div>
+        </div>
+
+        <div class="hero__cup-wrap">
+          <!-- COPO PROTAGONISTA (foto real) -->
+          <div class="cup">
+            <div class="cup__halo"></div>
+            <img class="cup__img" src="img/fotos/acai-splash.webp" alt="Açaí cremoso espirrando de uma tigela, com morangos, banana e granola voando" width="741" height="1010" fetchpriority="high">
+            <div class="cup__shadow"></div>
+          </div>
+        </div>
+
+        <!-- ingredientes flutuando (profundidade) -->
+        <div class="floaters" aria-hidden="true">
+          <div class="ing ing--1" data-depth="0.6" data-fly="-260,-180,-40"><div class="ing__m"><img src="img/frutas/framboesa.webp" alt=""></div></div>
+          <div class="ing ing--3 is-blur" data-depth="2" data-fly="-320,160,90"><div class="ing__m"><img src="img/frutas/amora.webp" alt=""></div></div>
+          <div class="ing ing--4" data-depth="0.9" data-fly="300,200,-70"><div class="ing__m"><img src="img/frutas/mirtilo.webp" alt=""></div></div>
+          <div class="ing ing--5 is-blur-sm" data-depth="0.4" data-fly="-180,-260,30"><div class="ing__m"><img src="img/frutas/mirtilo.webp" alt=""></div></div>
+          <div class="ing ing--7 is-blur" data-depth="2.4" data-fly="360,120,140"><div class="ing__m"><img src="img/frutas/framboesa.webp" alt=""></div></div>
+          <div class="ing ing--8" data-depth="0.7" data-fly="-240,260,-60"><div class="ing__m"><img src="img/frutas/amora-2.webp" alt=""></div></div>
+        </div>
+      </div>
+
+      <a href="#manifesto" class="scroll-hint" aria-label="Rolar para baixo">
+        <span>role</span><i></i>
+      </a>
+    </section>
+
+    <!-- ============ MANIFESTO ============ -->
+    <section class="manifesto" id="manifesto">
+      <p class="manifesto__text" data-split>
+        Na Oficina, o açaí é cremoso de verdade, gelado no ponto. Os complementos vão em potinhos separados, pra tudo chegar crocante, e você monta do seu jeito. Pra quem não se contenta com pouco.
+      </p>
+    </section>
+
+    <!-- ============ SABORES (scroll horizontal) ============ -->
+    <section class="sabores" id="sabores">
+      <div class="sabores__head">
+        <p class="eyebrow"><span class="dot"></span> Combos prontos</p>
+        <h2 class="title">Os que <em>viciam</em></h2>
+      </div>
+      <div class="sabores__track" id="sabores-track"></div>
+    </section>
+
+    <!-- ============ MONTE O SEU ============ -->
+    <section class="monte" id="monte">
+      <div class="monte__inner">
+        <div class="monte__intro">
+          <p class="eyebrow"><span class="dot"></span> A sua criação</p>
+          <h2 class="title">Monte o seu.<br><em>Do seu jeito.</em></h2>
+          <p class="muted">Escolha o tamanho e ganhe de 4 a 7 complementos grátis. Tudo vai em potinhos separados, pra manter a crocância até a última colherada. Quer mais? Os extras deixam tudo ainda mais irresistível.</p>
+        </div>
+
+        <form class="builder" id="builder">
+          <fieldset>
+            <legend><b>01</b> Tamanho</legend>
+            <div class="chips" id="sizes"></div>
+          </fieldset>
+          <fieldset>
+            <legend><b>02</b> Caldas e acompanhamentos <span class="free" id="free-count">0/4 grátis</span></legend>
+            <p class="group-label">Caldas</p>
+            <div class="chips" id="caldas"></div>
+            <p class="group-label">Acompanhamentos</p>
+            <div class="chips" id="acompanhamentos"></div>
+          </fieldset>
+          <fieldset>
+            <legend><b>03</b> Extras</legend>
+            <div class="chips" id="extras"></div>
+          </fieldset>
+          <div class="builder__bar">
+            <div class="builder__total">
+              <span>Total</span>
+              <strong id="total">R$ 0,00</strong>
+              <small id="count">0 complementos</small>
+            </div>
+            <button type="submit" class="btn btn--lime"><span>Pedir pelo WhatsApp</span></button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ A OFICINA / CONTATO ============ -->
+    <section class="oficina" id="oficina">
+      <h2 class="oficina__big">VEM PRA <span>OFICINA.</span></h2>
+      <div class="oficina__grid">
+        <div class="info">
+          <h3>Onde estamos</h3>
+          <p>Rua Nossa Senhora da Conceição, 19B<br>Itapuã · Salvador/BA</p>
+          <a class="link" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/search/?api=1&query=Rua+Nossa+Senhora+da+Concei%C3%A7%C3%A3o+19B+Itapu%C3%A3+Salvador+BA">Abrir no mapa →</a>
+        </div>
+        <div class="info">
+          <h3>Horários</h3>
+          <ul class="hours">
+            <li><span>Todos os dias</span><span>8h às 22h</span></li>
+          </ul>
+        </div>
+        <div class="info info--cta">
+          <h3>Fale com a gente</h3>
+          <p class="phone">(71) 99925-5741</p>
+          <a class="btn btn--lime" id="whatsapp-link" href="#" target="_blank" rel="noopener"><span>Chamar no WhatsApp</span></a>
+          <a class="btn btn--ghost btn--ifood" data-ifood href="#" target="_blank" rel="noopener"><span>Pedir no iFood</span></a>
+          <a class="btn btn--ghost" href="https://www.instagram.com/oficinadoacai.ssa/" target="_blank" rel="noopener"><span>@oficinadoacai.ssa</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="img/logo.jpg" alt="Oficina do Açaí" class="footer__logo">
+    <p>© <span id="year"></span> Oficina do Açaí · Itapuã, Salvador/BA. Feito com desejo.</p>
+    <p class="credits">Fotos: <a href="https://commons.wikimedia.org/w/index.php?curid=53465672" target="_blank" rel="noopener">chahayes</a>,
+      <a href="https://www.flickr.com/photos/27963141@N00/29342704790" target="_blank" rel="noopener">Courtbean</a> e
+      <a href="https://www.flickr.com/photos/155807330@N05/30276166867" target="_blank" rel="noopener">Ella Olsson</a>
+      (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, recortadas),
+      <a href="https://www.rawpixel.com/image/3282999" target="_blank" rel="noopener">rawpixel</a> (CC0).</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
